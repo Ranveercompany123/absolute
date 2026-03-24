@@ -1,0 +1,325 @@
+2025-07-08 05:36:23 → hhLeave balance updated for year 2025
+2025-07-08 05:39:11 → Leave balance updated for year 08-07-2025 05:39:11
+2025-07-08 05:40:14 → Leave balance updated for year 08-07-2025 09:10:14
+2025-07-10 03:50:09 → 
+2025-07-10 03:58:28 → 
+2025-07-10 04:02:06 → 
+2025-07-10 05:55:44 → 
+2025-07-10 05:56:48 → 
+2025-07-10 05:58:07 → 
+2025-07-10 05:58:57 → 
+2025-07-10 05:59:24 → 
+2025-07-10 05:59:45 → 
+2025-07-10 06:00:29 → 
+2025-07-10 06:00:49 → hh
+2025-07-10 06:01:06 → 
+2025-07-10 06:01:19 → hh
+2025-07-10 06:01:37 → hh
+2025-07-10 06:01:48 → 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Warning</p>
+<p>Message:  Undefined property: AutoUpdate::$Timesheet_model</p>
+<p>Filename: admin/AutoUpdate.php</p>
+<p>Line Number: 90</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php<br />
+			Line: 90<br />
+			Function: _error_handler			</p>
+
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\index.php<br />
+			Line: 319<br />
+			Function: require_once			</p>
+
+		
+	
+
+</div>
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: Error</p>
+<p>Message: Call to a member function attendance_first_in_check() on null</p>
+<p>Filename: C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php</p>
+<p>Line Number: 90</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\index.php<br />
+			Line: 319<br />
+			Function: require_once			</p>
+		
+	
+
+</div>
+2025-07-10 06:02:07 → CI_DB_pdo_result Object
+(
+    [conn_id] => PDO Object
+        (
+        )
+
+    [result_id] => PDOStatement Object
+        (
+            [queryString] => SELECT * FROM xin_attendance_time WHERE employee_id = 3 and attendance_date = '10-07-2025' limit 1
+        )
+
+    [result_array] => Array
+        (
+        )
+
+    [result_object] => Array
+        (
+        )
+
+    [custom_result_object] => Array
+        (
+        )
+
+    [current_row] => 0
+    [num_rows] => 
+    [row_data] => 
+)
+
+2025-07-10 06:02:26 → Array
+(
+)
+
+2025-07-10 06:03:10 → Array
+(
+    [0] => stdClass Object
+        (
+            [time_attendance_id] => 25
+            [employee_id] => 3
+            [attendance_date] => 10-07-2025
+            [clock_in] => 10-07-2025 09:00:00
+            [clock_in_ip_address] => 
+            [clock_out] => 10-07-2025 20:00:00
+            [clock_out_ip_address] => 
+            [clock_in_out] => 0
+            [clock_in_latitude] => 
+            [clock_in_longitude] => 
+            [clock_out_latitude] => 
+            [clock_out_longitude] => 
+            [time_late] => 10-07-2025 09:00:00
+            [early_leaving] => 10-07-2025 20:00:00
+            [overtime] => 10-07-2025 20:00:00
+            [total_work] => 11:0
+            [total_rest] => 
+            [attendance_status] => Present
+        )
+
+)
+
+2025-07-10 06:04:17 → 
+2025-07-10 06:04:29 → 
+2025-07-10 06:04:58 → gg
+2025-07-10 06:05:16 → gg
+2025-07-10 06:05:40 → gg not
+2025-07-10 06:05:50 → gg not
+2025-07-10 06:06:25 → gg not
+2025-07-10 06:06:41 → gg not
+2025-07-10 06:06:55 → yesArray
+(
+)
+
+2025-07-10 06:21:04 → 
+2025-07-10 06:33:38 → 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: ArgumentCountError</p>
+<p>Message: Too few arguments to function check_working_day(), 0 passed in C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php on line 92 and exactly 3 expected</p>
+<p>Filename: C:\xampp\htdocs\Absolute-Backend\hrms\application\helpers\general_helper.php</p>
+<p>Line Number: 121</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php<br />
+			Line: 92<br />
+			Function: check_working_day			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\index.php<br />
+			Line: 319<br />
+			Function: require_once			</p>
+		
+	
+
+</div>
+2025-07-10 06:38:51 → 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: PDOException</p>
+<p>Message: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''_in_time' from xin_office_shift where office_shift_id = 3 AND company_id=20' at line 1</p>
+<p>Filename: C:\xampp\htdocs\Absolute-Backend\hrms\system\database\drivers\pdo\pdo_driver.php</p>
+<p>Line Number: 184</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\application\helpers\general_helper.php<br />
+			Line: 125<br />
+			Function: query			</p>
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php<br />
+			Line: 94<br />
+			Function: check_working_day			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\index.php<br />
+			Line: 319<br />
+			Function: require_once			</p>
+		
+	
+
+</div>
+2025-07-10 06:42:23 → Array
+(
+    [0] => stdClass Object
+        (
+            [thursday_in_time] => 09:00
+        )
+
+)
+
+2025-07-10 06:42:40 → stdClass Object
+(
+    [thursday_in_time] => 09:00
+)
+
+2025-07-10 06:43:13 → stdClass Object
+(
+    [thursday_in_time] => 09:00
+)
+
+2025-07-10 06:43:47 → stdClass Object
+(
+    [thursday_in_time] => 
+)
+
+2025-07-10 06:56:54 → 
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>An uncaught Exception was encountered</h4>
+
+<p>Type: ParseError</p>
+<p>Message: syntax error, unexpected single-quoted string "._in_time"</p>
+<p>Filename: C:\xampp\htdocs\Absolute-Backend\hrms\application\helpers\general_helper.php</p>
+<p>Line Number: 127</p>
+
+
+	<p>Backtrace:</p>
+	
+		
+	
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\application\controllers\admin\AutoUpdate.php<br />
+			Line: 11<br />
+			Function: __construct			</p>
+		
+	
+		
+	
+		
+			<p style="margin-left:10px">
+			File: C:\xampp\htdocs\Absolute-Backend\hrms\index.php<br />
+			Line: 319<br />
+			Function: require_once			</p>
+		
+	
+
+</div>
+2025-07-10 06:57:31 → 
+2025-07-10 06:59:05 → 09:00
+2025-07-10 07:13:22 → CI_DB_pdo_result Object
+(
+    [conn_id] => PDO Object
+        (
+        )
+
+    [result_id] => PDOStatement Object
+        (
+            [queryString] => SELECT * FROM xin_holidays WHERE ('10-07-2025' between start_date and end_date) or (start_date = '10-07-2025' or end_date = '10-07-2025') limit 1
+        )
+
+    [result_array] => Array
+        (
+        )
+
+    [result_object] => Array
+        (
+        )
+
+    [custom_result_object] => Array
+        (
+        )
+
+    [current_row] => 0
+    [num_rows] => 
+    [row_data] => 
+)
+
+2025-07-10 07:13:36 → Array
+(
+)
+
+2025-07-10 07:20:36 → 
+2025-07-10 07:21:15 → 
+2025-07-10 07:22:38 → 
+2025-07-10 07:23:00 → 
+2025-07-10 07:24:00 → 
+2025-07-10 07:24:15 → 
+2025-07-10 09:27:43 → 

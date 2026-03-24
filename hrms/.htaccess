@@ -1,0 +1,30 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # ---------------------------------------
+    # Handle Authorization Header (AJAX / API)
+    # ---------------------------------------
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # ---------------------------------------
+    # Front Controller
+    # ---------------------------------------
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+
+    SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+</IfModule>
+
+# ---------------------------------------
+# PHP limits (safe for local)
+# ---------------------------------------
+php_value max_input_vars 50000
+php_value max_multipart_body_parts 50000
+php_value post_max_size 64M
+php_value upload_max_filesize 64M

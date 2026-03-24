@@ -1,0 +1,13 @@
+{
+    "libre baskerville": {
+        "normal": "libre_baskerville_normal_81892df49bc63aa1e1aaec1d3b205b42"
+    },
+    "comic neue": {
+        "300_italic": "C:\\xampp\\htdocs\\Absolute-Backend\\hrms\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/comic_neue_300_italic_65aa69f0970aa426eb5b265ca4dfac7d",
+        "italic": "C:\\xampp\\htdocs\\Absolute-Backend\\hrms\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/comic_neue_italic_f68cf7a8ecf82c692327147a8409aad3",
+        "bold_italic": "C:\\xampp\\htdocs\\Absolute-Backend\\hrms\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/comic_neue_bold_italic_4f82f25f0d3809c0b88a549f27d16e78",
+        "300": "C:\\xampp\\htdocs\\Absolute-Backend\\hrms\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/comic_neue_300_6cb9f43f3a1d17f646ab55cad2d986cd",
+        "normal": "C:\\xampp\\htdocs\\Absolute-Backend\\hrms\\application\\third_party\\dompdf\\vendor\\dompdf\\dompdf\/lib\/fonts\/comic_neue_normal_b777dae3da924794308c0c738ddb5843",
+        "bold": "comic_neue_bold_003da37e02699c418b83df9a7901bfe4"
+    }
+}
